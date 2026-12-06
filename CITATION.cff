@@ -30,6 +30,8 @@ abstract: >-
   Release 2.1.1 is the complete 2.1.0 content: the GitHub release and
   archive tagged 2.1.0 hold only the metadata commit, because the code and
   results commit had not been pushed when that release was cut.
+  Release 2.2.0 adds the revision/ folder with the analyses made for the
+  revised manuscript; results of 2.1.1 are unchanged.
   Release 1.1.0 remains the version that reproduces the
   numbers of arXiv:2606.02004v3. Contains no proprietary or production data.
 type: software
@@ -38,9 +40,9 @@ authors:
     family-names: Beskorovainyi
     orcid: "https://orcid.org/0009-0004-7005-6242"
     affiliation: "Besk Tech"
-version: "2.1.1"
-date-released: "2026-10-18"
-# Version DOI of release 2.1.1: to be filled in once Zenodo has minted it, e.g.
+version: "2.2.0"
+date-released: "2026-12-06"
+# Version DOI of release 2.2.0: to be filled in once Zenodo has minted it, e.g.
 # doi: "10.5281/zenodo.XXXXXXXX"
 # Concept DOI (resolves to the latest release): 10.5281/zenodo.20909562
 doi: "10.5281/zenodo.20909562"

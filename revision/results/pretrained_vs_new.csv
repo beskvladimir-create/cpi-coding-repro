@@ -1,0 +1,10 @@
+pretrained,vs,wins,losses,ties,mean_diff_points
+DistilBERT fine-tuned (3 epochs),Char CNN,0,25,5,-1.0883333333333334
+DistilBERT fine-tuned (3 epochs),TF-IDF unigram + LogReg,29,1,0,2.141
+DistilBERT fine-tuned (3 epochs),fastText embeddings + LogReg,23,6,1,1.0063333333333335
+DistilBERT fine-tuned (matched stop),Char CNN,0,22,8,-0.6106666666666666
+DistilBERT fine-tuned (matched stop),TF-IDF unigram + LogReg,30,0,0,2.618666666666667
+DistilBERT fine-tuned (matched stop),fastText embeddings + LogReg,27,1,2,1.484
+MiniLM embeddings + LogReg,Char CNN,0,30,0,-2.9749999999999996
+MiniLM embeddings + LogReg,TF-IDF unigram + LogReg,15,13,2,0.2543333333333333
+MiniLM embeddings + LogReg,fastText embeddings + LogReg,10,20,0,-0.8803333333333332

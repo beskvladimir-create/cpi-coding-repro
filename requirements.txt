@@ -20,3 +20,5 @@ torch==2.5.1
 # a GPU is advisable). The released pretrained results were run with
 # transformers 5.16.1 and torch 2.11.0 on Kaggle:
 # transformers==5.16.1
+# Optional, only for revision/new_models.py and revision/conv_check.py (fastText baseline):
+# gensim==4.4.0
